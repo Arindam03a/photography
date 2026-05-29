@@ -1,0 +1,6 @@
+{
+  "name": "ARINDAM - Photography Portfolio",
+  "description": "Premium cinematic photography brand website and portfolio for Arindam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
